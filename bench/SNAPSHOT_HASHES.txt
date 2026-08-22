@@ -1,4 +1,4 @@
 c6fd0e5648c89a37dd6caae4e048f477c4915b0020e81ae76934e0f35bb47ebe *bench/src/chain.py
 e75cd921cec812f6ab160cc185c19e1ba48ece376187159aa3bca416b61f1f16 *bench/src/exporter.py
 19bc9534f1e00bf89791aab3aa364604c435bd1b1b6b143eb09db6a9f55b455c *bench/src/loans.py
-936f27b2ad089dde23b3228dfbda0a92612e004f14e9d768abeaa53b9e432f27 *bench/src/witness.py
+e486e61d14e5ff5506ed8b6cbf8934c9f17270ead60d78ffaa5a1ea6e3dcd809 *bench/src/witness.py
